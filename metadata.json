@@ -1,0 +1,7 @@
+{
+  "name": "Gemstance Orchestrator",
+  "description": "A sophisticated platform for managing and simulating AI agents (Gemstances) with distinct personalities, capabilities, and memories.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
